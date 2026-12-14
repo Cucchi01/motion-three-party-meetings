@@ -1,4 +1,9 @@
 # Motion in three party meetings
+
+Course project in DT2112 Speech Technology at KTH (2025) by Andrea Cucchietti, Kevin Karim and Paul Leroux, supervised by Jens Edlund and Ghazaleh Esfandiari Baiat.
+
+📄 **[Report (PDF)](Speech_Technology_Report.pdf)**
+
 This repository includes an analysis of motions in the context of 3-party Zoom meetings using the MEET corpus (The MEET Corpus: Collocated, Distant and Hybrid Three-party Meetings with a Ranking Task).  
 The study is based on the intuitive belief that motion provides insights on speech dialogues. In particular, it wants to address:  
 - Is it possible to predict the person speaking considering only the overall body motion?  
